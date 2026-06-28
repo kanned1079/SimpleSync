@@ -1,0 +1,38 @@
+# Binaries and executables
+simplesync
+simplesync.exe
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Database files
+simplesync.db
+simplesync.db-journal
+simplesync.db-wal
+simplesync.db-shm
+
+# Log files
+simplesync.log
+*.log
+
+# Local configuration files
+config.yaml
+config.yaml.bak
+
+# Test and temporary directories
+test_folder_a/
+test_folder_b/
+test_photos_a/
+test_photos_b/
+folder_a/
+folder_b/
+
+# IDE and editors
+.idea/
+*.iml
+.vscode/
+*.code-workspace
+.DS_Store
+Thumbs.db
